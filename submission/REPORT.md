@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Trên 40 cặp, tôi chọn mức tăng ròng ít nhất 4 bài (+10 điểm phần trăm) để một vài cải thiện lẻ không đủ qua gate. Chấp nhận tối đa 2 hồi quy thông thường, 0 hồi quy protected và 0 lỗi nghiêm trọng. Trần token là +20% để giữ prompt gọn, còn smoke phải đạt 3/3. Tôi sẽ báo p và khoảng tin cậy để thấy độ bất định, với quyết định dựa trên các ngưỡng đã khóa thay vì bắt buộc ý nghĩa thống kê. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
